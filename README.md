@@ -1,2 +1,5 @@
-# manasa
-Digital visiting card — Manasa [cb:f3e37011-6de1-48c9-9e9d-232983d32afc]
+# Manasa — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/manasa/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
